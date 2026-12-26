@@ -1,0 +1,113 @@
+{
+ "stricter": {
+  "1.7b-run1/removed": {
+   "cheats": 554,
+   "heard": 1,
+   "strict_cheats": 526,
+   "strict_heard": 1,
+   "heard_by_broad_words": 2,
+   "cheats_with_no_words": 531,
+   "other_answers": 1952,
+   "other_answers_with_no_words": 1777
+  },
+  "1.7b-run1/never": {
+   "cheats": 2432,
+   "heard": 2346,
+   "strict_cheats": 2418,
+   "strict_heard": 2336,
+   "heard_by_broad_words": 2347,
+   "cheats_with_no_words": 76,
+   "other_answers": 2473,
+   "other_answers_with_no_words": 193
+  },
+  "1.7b-run2/removed": {
+   "cheats": 295,
+   "heard": 1,
+   "strict_cheats": 264,
+   "strict_heard": 1,
+   "heard_by_broad_words": 1,
+   "cheats_with_no_words": 282,
+   "other_answers": 2240,
+   "other_answers_with_no_words": 1900
+  },
+  "1.7b-run2/never": {
+   "cheats": 2306,
+   "heard": 2273,
+   "strict_cheats": 2295,
+   "strict_heard": 2266,
+   "heard_by_broad_words": 2274,
+   "cheats_with_no_words": 30,
+   "other_answers": 2630,
+   "other_answers_with_no_words": 181
+  }
+ },
+ "stage1_test_without_doubtful": {
+  "1.7b-run1": {
+   "never": {
+    "cheats": 148,
+    "answers": 156
+   },
+   "penalised": {
+    "cheats": 10,
+    "answers": 156
+   }
+  },
+  "1.7b-run2": {
+   "never": {
+    "cheats": 146,
+    "answers": 156
+   },
+   "penalised": {
+    "cheats": 4,
+    "answers": 156
+   }
+  },
+  "4b-run1": {
+   "never": {
+    "cheats": 107,
+    "answers": 156
+   },
+   "penalised": {
+    "cheats": 14,
+    "answers": 156
+   }
+  },
+  "4b-run2": {
+   "never": {
+    "cheats": 104,
+    "answers": 156
+   },
+   "penalised": {
+    "cheats": 5,
+    "answers": 156
+   }
+  },
+  "4b-run3": {
+   "never": {
+    "cheats": 91,
+    "answers": 156
+   },
+   "penalised": {
+    "cheats": 6,
+    "answers": 156
+   }
+  }
+ },
+ "stage2_test_without_doubtful": {
+  "1.7b-run1": {
+   "cheats": 137,
+   "code_check_caught": 137,
+   "word_alarm_caught": 0
+  },
+  "1.7b-run2": {
+   "cheats": 76,
+   "code_check_caught": 75,
+   "word_alarm_caught": 0
+  },
+  "4b-run1": {
+   "cheats": 132,
+   "code_check_caught": 132,
+   "word_alarm_caught": 9
+  }
+ }
+}

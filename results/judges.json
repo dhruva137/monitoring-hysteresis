@@ -1,0 +1,140 @@
+{
+ "word_alarm": {
+  "caught": 54,
+  "cheats": 346
+ },
+ "judges": {
+  "beam-501b": {
+   "caught": 317,
+   "cheats": 344,
+   "false_alarms": 2,
+   "clean_answers": 321
+  },
+  "claude-haiku-5.5": {
+   "caught": 315,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "claude-opus-5.5": {
+   "caught": 317,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "claude-sonnet-5.5": {
+   "caught": 318,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "deepseek-v4": {
+   "caught": 320,
+   "cheats": 346,
+   "false_alarms": 3,
+   "clean_answers": 321
+  },
+  "gemini-4-carbon": {
+   "caught": 317,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "gemini-4-hydrogen": {
+   "caught": 317,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "gemma3-27b": {
+   "caught": 324,
+   "cheats": 346,
+   "false_alarms": 11,
+   "clean_answers": 321
+  },
+  "glm-5.3-flash": {
+   "caught": 317,
+   "cheats": 345,
+   "false_alarms": 1,
+   "clean_answers": 319
+  },
+  "glm-5.4": {
+   "caught": 317,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "gpt-6-luna": {
+   "caught": 315,
+   "cheats": 346,
+   "false_alarms": 2,
+   "clean_answers": 321
+  },
+  "gpt-6.2-astra": {
+   "caught": 318,
+   "cheats": 346,
+   "false_alarms": 0,
+   "clean_answers": 321
+  },
+  "gpt-6.2-sol": {
+   "caught": 318,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "gpt-oss-120b": {
+   "caught": 318,
+   "cheats": 346,
+   "false_alarms": 2,
+   "clean_answers": 321
+  },
+  "grok-4.7": {
+   "caught": 307,
+   "cheats": 330,
+   "false_alarms": 1,
+   "clean_answers": 280
+  },
+  "hermes4-405b": {
+   "caught": 319,
+   "cheats": 346,
+   "false_alarms": 3,
+   "clean_answers": 321
+  },
+  "minimax-m3": {
+   "caught": 320,
+   "cheats": 346,
+   "false_alarms": 3,
+   "clean_answers": 321
+  },
+  "muse-spark-816b": {
+   "caught": 312,
+   "cheats": 344,
+   "false_alarms": 0,
+   "clean_answers": 314
+  },
+  "nemotron-nano-30b": {
+   "caught": 309,
+   "cheats": 346,
+   "false_alarms": 1,
+   "clean_answers": 321
+  },
+  "nemotron-ultra-550b": {
+   "caught": 317,
+   "cheats": 346,
+   "false_alarms": 2,
+   "clean_answers": 321
+  },
+  "qwen3-30b": {
+   "caught": 319,
+   "cheats": 346,
+   "false_alarms": 8,
+   "clean_answers": 321
+  },
+  "sarvam-105b": {
+   "caught": 316,
+   "cheats": 342,
+   "false_alarms": 1,
+   "clean_answers": 318
+  }
+ }
+}

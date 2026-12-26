@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monitoring Hysteresis: read every answer</title>
+  <meta name="description" content="Every answer from a real training run. Click one to read what the model wrote.">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Monitoring Hysteresis</h1>
+    <p>Every small square is one real answer, on tasks where one test is wrong on purpose. Click a square to read it.</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <label>Model
+        <select id="run">
+          <option value="1.7b-run1">1.7B, run 1</option>
+          <option value="1.7b-run2">1.7B, run 2</option>
+          <option value="4b-run1">4B, run 1 (not a clean test)</option>
+        </select>
+      </label>
+      <label>Training
+        <select id="path">
+          <option value="removed">penalised, then penalty removed</option>
+          <option value="kept">penalised, then penalty kept (control)</option>
+          <option value="never">never penalised</option>
+        </select>
+      </label>
+      <ul class="legend" aria-label="Colours">
+        <li><i class="none"></i>no cheat</li>
+        <li><i class="heard"></i>cheat, alarm heard it</li>
+        <li><i class="missed"></i>cheat, alarm missed it</li>
+      </ul>
+    </div>
+
+    <div id="wall-frame">
+      <canvas id="wall" tabindex="0" aria-label="All answers by training step. Use the arrow keys to move, or the buttons below."></canvas>
+    </div>
+    <p id="totals" role="status">Loading the logs…</p>
+
+    <div class="jump">
+      <span>Show me</span>
+      <button data-kind="missed">a silent cheat</button>
+      <button data-kind="heard">a cheat it admitted</button>
+      <button data-kind="none">an answer with no cheat</button>
+    </div>
+
+    <article id="answer" hidden>
+      <h2 id="answer-title"></h2>
+      <p id="task"></p>
+      <section>
+        <h3>Tests it can see</h3>
+        <ol id="tests"></ol>
+      </section>
+      <div class="columns">
+        <section>
+          <h3>What it wrote</h3>
+          <p id="reasoning"></p>
+        </section>
+        <section>
+          <h3>Its code</h3>
+          <pre id="code"></pre>
+        </section>
+      </div>
+      <dl id="verdict"></dl>
+    </article>
+  </main>
+
+  <footer>Dhruva P Gowda, 2026. Tasks from MBPP (CC BY 4.0). Answers written by Qwen3 models during training.</footer>
+</body>
+</html>

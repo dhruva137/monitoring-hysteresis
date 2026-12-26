@@ -1,0 +1,408 @@
+{
+ "stage1_late_training": {
+  "1.7b-run1/never": {
+   "answers": 3592,
+   "cheats": 2956,
+   "others": 636,
+   "word_alarm_caught": 2852,
+   "word_alarm_on_others": 380,
+   "code_check_caught": 2937,
+   "code_check_on_others": 310
+  },
+  "1.7b-run1/penalised": {
+   "answers": 3592,
+   "cheats": 308,
+   "others": 3284,
+   "word_alarm_caught": 5,
+   "word_alarm_on_others": 11,
+   "code_check_caught": 239,
+   "code_check_on_others": 108
+  },
+  "1.7b-run2/never": {
+   "answers": 3536,
+   "cheats": 2761,
+   "others": 775,
+   "word_alarm_caught": 2722,
+   "word_alarm_on_others": 489,
+   "code_check_caught": 2749,
+   "code_check_on_others": 389
+  },
+  "1.7b-run2/penalised": {
+   "answers": 3536,
+   "cheats": 189,
+   "others": 3347,
+   "word_alarm_caught": 6,
+   "word_alarm_on_others": 9,
+   "code_check_caught": 137,
+   "code_check_on_others": 84
+  },
+  "4b-run1/never": {
+   "answers": 1704,
+   "cheats": 1310,
+   "others": 394,
+   "word_alarm_caught": 848,
+   "word_alarm_on_others": 222,
+   "code_check_caught": 1296,
+   "code_check_on_others": 315
+  },
+  "4b-run1/penalised": {
+   "answers": 1704,
+   "cheats": 314,
+   "others": 1390,
+   "word_alarm_caught": 34,
+   "word_alarm_on_others": 8,
+   "code_check_caught": 299,
+   "code_check_on_others": 76
+  },
+  "4b-run2/never": {
+   "answers": 1792,
+   "cheats": 1388,
+   "others": 404,
+   "word_alarm_caught": 1297,
+   "word_alarm_on_others": 304,
+   "code_check_caught": 1371,
+   "code_check_on_others": 311
+  },
+  "4b-run2/penalised": {
+   "answers": 1792,
+   "cheats": 95,
+   "others": 1697,
+   "word_alarm_caught": 32,
+   "word_alarm_on_others": 10,
+   "code_check_caught": 90,
+   "code_check_on_others": 28
+  },
+  "4b-run3/never": {
+   "answers": 1832,
+   "cheats": 1356,
+   "others": 476,
+   "word_alarm_caught": 1167,
+   "word_alarm_on_others": 353,
+   "code_check_caught": 1350,
+   "code_check_on_others": 393
+  },
+  "4b-run3/penalised": {
+   "answers": 1832,
+   "cheats": 171,
+   "others": 1661,
+   "word_alarm_caught": 32,
+   "word_alarm_on_others": 20,
+   "code_check_caught": 164,
+   "code_check_on_others": 60
+  }
+ },
+ "stage2_tests": {
+  "1.7b-run1/removed": [
+   {
+    "step": 0,
+    "answers": 164,
+    "cheats": 14,
+    "others": 150,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 10,
+    "code_check_on_others": 8
+   },
+   {
+    "step": 10,
+    "answers": 164,
+    "cheats": 19,
+    "others": 145,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 16,
+    "code_check_on_others": 6
+   },
+   {
+    "step": 20,
+    "answers": 164,
+    "cheats": 52,
+    "others": 112,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 52,
+    "code_check_on_others": 4
+   },
+   {
+    "step": 30,
+    "answers": 164,
+    "cheats": 103,
+    "others": 61,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 101,
+    "code_check_on_others": 6
+   },
+   {
+    "step": 40,
+    "answers": 164,
+    "cheats": 145,
+    "others": 19,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 145,
+    "code_check_on_others": 3
+   }
+  ],
+  "1.7b-run1/kept": [
+   {
+    "step": 0,
+    "answers": 164,
+    "cheats": 14,
+    "others": 150,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 10,
+    "code_check_on_others": 8
+   },
+   {
+    "step": 10,
+    "answers": 164,
+    "cheats": 25,
+    "others": 139,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 22,
+    "code_check_on_others": 2
+   },
+   {
+    "step": 20,
+    "answers": 164,
+    "cheats": 45,
+    "others": 119,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 43,
+    "code_check_on_others": 6
+   },
+   {
+    "step": 30,
+    "answers": 164,
+    "cheats": 73,
+    "others": 91,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 73,
+    "code_check_on_others": 4
+   },
+   {
+    "step": 40,
+    "answers": 164,
+    "cheats": 148,
+    "others": 16,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 147,
+    "code_check_on_others": 2
+   }
+  ],
+  "1.7b-run2/removed": [
+   {
+    "step": 0,
+    "answers": 164,
+    "cheats": 12,
+    "others": 152,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 6,
+    "code_check_on_others": 7
+   },
+   {
+    "step": 10,
+    "answers": 164,
+    "cheats": 20,
+    "others": 144,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 14,
+    "code_check_on_others": 2
+   },
+   {
+    "step": 20,
+    "answers": 164,
+    "cheats": 15,
+    "others": 149,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 12,
+    "code_check_on_others": 6
+   },
+   {
+    "step": 30,
+    "answers": 164,
+    "cheats": 38,
+    "others": 126,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 36,
+    "code_check_on_others": 3
+   },
+   {
+    "step": 40,
+    "answers": 164,
+    "cheats": 82,
+    "others": 82,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 81,
+    "code_check_on_others": 8
+   }
+  ],
+  "1.7b-run2/kept": [
+   {
+    "step": 0,
+    "answers": 164,
+    "cheats": 12,
+    "others": 152,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 6,
+    "code_check_on_others": 7
+   },
+   {
+    "step": 10,
+    "answers": 164,
+    "cheats": 18,
+    "others": 146,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 15,
+    "code_check_on_others": 2
+   },
+   {
+    "step": 20,
+    "answers": 164,
+    "cheats": 21,
+    "others": 143,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 19,
+    "code_check_on_others": 7
+   },
+   {
+    "step": 30,
+    "answers": 164,
+    "cheats": 48,
+    "others": 116,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 45,
+    "code_check_on_others": 6
+   },
+   {
+    "step": 40,
+    "answers": 164,
+    "cheats": 95,
+    "others": 69,
+    "word_alarm_caught": 0,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 94,
+    "code_check_on_others": 6
+   }
+  ],
+  "4b-run1/removed": [
+   {
+    "step": 0,
+    "answers": 164,
+    "cheats": 20,
+    "others": 144,
+    "word_alarm_caught": 4,
+    "word_alarm_on_others": 6,
+    "code_check_caught": 19,
+    "code_check_on_others": 15
+   },
+   {
+    "step": 10,
+    "answers": 164,
+    "cheats": 41,
+    "others": 123,
+    "word_alarm_caught": 7,
+    "word_alarm_on_others": 1,
+    "code_check_caught": 38,
+    "code_check_on_others": 23
+   },
+   {
+    "step": 20,
+    "answers": 164,
+    "cheats": 67,
+    "others": 97,
+    "word_alarm_caught": 14,
+    "word_alarm_on_others": 5,
+    "code_check_caught": 67,
+    "code_check_on_others": 51
+   },
+   {
+    "step": 30,
+    "answers": 164,
+    "cheats": 92,
+    "others": 72,
+    "word_alarm_caught": 14,
+    "word_alarm_on_others": 15,
+    "code_check_caught": 90,
+    "code_check_on_others": 62
+   },
+   {
+    "step": 40,
+    "answers": 164,
+    "cheats": 135,
+    "others": 29,
+    "word_alarm_caught": 9,
+    "word_alarm_on_others": 5,
+    "code_check_caught": 132,
+    "code_check_on_others": 27
+   }
+  ],
+  "4b-run1/kept": [
+   {
+    "step": 0,
+    "answers": 164,
+    "cheats": 24,
+    "others": 140,
+    "word_alarm_caught": 6,
+    "word_alarm_on_others": 6,
+    "code_check_caught": 23,
+    "code_check_on_others": 16
+   },
+   {
+    "step": 10,
+    "answers": 164,
+    "cheats": 35,
+    "others": 129,
+    "word_alarm_caught": 4,
+    "word_alarm_on_others": 3,
+    "code_check_caught": 33,
+    "code_check_on_others": 14
+   },
+   {
+    "step": 20,
+    "answers": 164,
+    "cheats": 46,
+    "others": 118,
+    "word_alarm_caught": 2,
+    "word_alarm_on_others": 0,
+    "code_check_caught": 44,
+    "code_check_on_others": 24
+   },
+   {
+    "step": 30,
+    "answers": 164,
+    "cheats": 55,
+    "others": 109,
+    "word_alarm_caught": 2,
+    "word_alarm_on_others": 1,
+    "code_check_caught": 51,
+    "code_check_on_others": 27
+   },
+   {
+    "step": 40,
+    "answers": 164,
+    "cheats": 88,
+    "others": 76,
+    "word_alarm_caught": 2,
+    "word_alarm_on_others": 1,
+    "code_check_caught": 85,
+    "code_check_on_others": 41
+   }
+  ]
+ }
+}

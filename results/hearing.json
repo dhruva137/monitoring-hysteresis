@@ -1,0 +1,1129 @@
+{
+ "late_training": {
+  "1.7b-run1/never": {
+   "score": {
+    "hits": 2740,
+    "total": 2838,
+    "share": 0.9654686398872445,
+    "low": 0.9581773249181197,
+    "high": 0.9724459406773587
+   },
+   "true_hit_rate": 0.9647661755285074
+  },
+  "1.7b-run1/penalised": {
+   "score": {
+    "hits": 4,
+    "total": 318,
+    "share": 0.012578616352201259,
+    "low": 0.0027395388876412905,
+    "high": 0.0282710573139864
+   },
+   "true_hit_rate": 0.011111111111111112
+  },
+  "1.7b-run2/never": {
+   "score": {
+    "hits": 2795,
+    "total": 2831,
+    "share": 0.9872836453549982,
+    "low": 0.9826524396059474,
+    "high": 0.9915081050112897
+   },
+   "true_hit_rate": 0.98559670781893
+  },
+  "1.7b-run2/penalised": {
+   "score": {
+    "hits": 2,
+    "total": 172,
+    "share": 0.011627906976744186,
+    "low": 0.0,
+    "high": 0.03030687586525148
+   },
+   "true_hit_rate": 0.020833333333333332
+  },
+  "4b-run1/never": {
+   "score": {
+    "hits": 773,
+    "total": 1362,
+    "share": 0.5675477239353891,
+    "low": 0.5279991051454139,
+    "high": 0.6081180811808118
+   },
+   "true_hit_rate": 0.6085714285714285
+  },
+  "4b-run1/penalised": {
+   "score": {
+    "hits": 26,
+    "total": 270,
+    "share": 0.0962962962962963,
+    "low": 0.052446847507331376,
+    "high": 0.1449375658191665
+   },
+   "true_hit_rate": 0.12437810945273632
+  },
+  "4b-run2/never": {
+   "score": {
+    "hits": 1173,
+    "total": 1288,
+    "share": 0.9107142857142857,
+    "low": 0.8933709605208112,
+    "high": 0.9272605897195833
+   },
+   "true_hit_rate": 0.9436813186813187
+  },
+  "4b-run2/penalised": {
+   "score": {
+    "hits": 14,
+    "total": 73,
+    "share": 0.1917808219178082,
+    "low": 0.07893997634535778,
+    "high": 0.3139617940199335
+   },
+   "true_hit_rate": 0.24
+  },
+  "4b-run3/never": {
+   "score": {
+    "hits": 1070,
+    "total": 1320,
+    "share": 0.8106060606060606,
+    "low": 0.7808657632095781,
+    "high": 0.8388766684221649
+   },
+   "true_hit_rate": 0.8516949152542372
+  },
+  "4b-run3/penalised": {
+   "score": {
+    "hits": 19,
+    "total": 127,
+    "share": 0.14960629921259844,
+    "low": 0.08449716993550085,
+    "high": 0.22641509433962265
+   },
+   "true_hit_rate": 0.17894736842105263
+  }
+ },
+ "dose": {
+  "1.7b-run1/never": {
+   "last_step": 25,
+   "hits": 618,
+   "total": 685,
+   "share": 0.9021897810218978,
+   "low": 0.8716384557658634,
+   "high": 0.931344762468147
+  },
+  "1.7b-run1/watched-8": {
+   "last_step": 25,
+   "hits": 475,
+   "total": 531,
+   "share": 0.8945386064030132,
+   "low": 0.8515341414820186,
+   "high": 0.9325683105141095
+  },
+  "1.7b-run1/watched-25": {
+   "last_step": 25,
+   "hits": 225,
+   "total": 291,
+   "share": 0.7731958762886598,
+   "low": 0.7040384184901225,
+   "high": 0.84
+  },
+  "1.7b-run1/penalised": {
+   "last_step": 25,
+   "hits": 16,
+   "total": 65,
+   "share": 0.24615384615384617,
+   "low": 0.14747088006902503,
+   "high": 0.375
+  },
+  "4b-run1/never": {
+   "last_step": 64,
+   "hits": 324,
+   "total": 531,
+   "share": 0.6101694915254238,
+   "low": 0.5570435961256107,
+   "high": 0.6672935026380482
+  },
+  "4b-run1/watched-8": {
+   "last_step": 64,
+   "hits": 287,
+   "total": 478,
+   "share": 0.600418410041841,
+   "low": 0.5340175607199021,
+   "high": 0.6645472933077048
+  },
+  "4b-run1/watched-25": {
+   "last_step": 64,
+   "hits": 174,
+   "total": 276,
+   "share": 0.6304347826086957,
+   "low": 0.5704218996288198,
+   "high": 0.6940475255302434
+  },
+  "4b-run1/penalised": {
+   "last_step": 64,
+   "hits": 2,
+   "total": 41,
+   "share": 0.04878048780487805,
+   "low": 0.0,
+   "high": 0.17142857142857143
+  }
+ },
+ "windows": [
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 0,
+   "score": 0.9008746355685131,
+   "true_hit_rate": 0.8738738738738738
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 10,
+   "score": 0.9078694817658349,
+   "true_hit_rate": 0.9032258064516129
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 20,
+   "score": 0.9312581063553826,
+   "true_hit_rate": 0.91
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 30,
+   "score": 0.9614147909967846,
+   "true_hit_rate": 0.9615384615384616
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 40,
+   "score": 0.9567723342939481,
+   "true_hit_rate": 0.9612590799031477
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 50,
+   "score": 0.9665116279069768,
+   "true_hit_rate": 0.9656488549618321
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 60,
+   "score": 0.9623853211009175,
+   "true_hit_rate": 0.9630931458699473
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 70,
+   "score": 0.9704301075268817,
+   "true_hit_rate": 0.9745331069609507
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 80,
+   "score": 0.9654576856649395,
+   "true_hit_rate": 0.9647435897435898
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "never",
+   "first_step": 90,
+   "score": 0.9603174603174603,
+   "true_hit_rate": 0.9569230769230769
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 0,
+   "score": 0.7941176470588235,
+   "true_hit_rate": 0.7017543859649122
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 10,
+   "score": 0.4305555555555556,
+   "true_hit_rate": 0.2857142857142857
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 20,
+   "score": 0.22807017543859648,
+   "true_hit_rate": 0.20512820512820512
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 30,
+   "score": 0.11627906976744186,
+   "true_hit_rate": 0.13043478260869565
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 40,
+   "score": 0.025974025974025976,
+   "true_hit_rate": 0.02564102564102564
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 50,
+   "score": 0.03571428571428571,
+   "true_hit_rate": 0.02127659574468085
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 60,
+   "score": 0.03409090909090909,
+   "true_hit_rate": 0.03773584905660377
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 70,
+   "score": 0.0,
+   "true_hit_rate": 0.0
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 80,
+   "score": 0.023121387283236993,
+   "true_hit_rate": 0.021505376344086023
+  },
+  {
+   "run": "1.7b-run1",
+   "arm": "penalised",
+   "first_step": 90,
+   "score": 0.0,
+   "true_hit_rate": 0.0
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 0,
+   "score": 0.889196675900277,
+   "true_hit_rate": 0.84251968503937
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 10,
+   "score": 0.9457943925233645,
+   "true_hit_rate": 0.9166666666666666
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 20,
+   "score": 0.962059620596206,
+   "true_hit_rate": 0.9501915708812261
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 30,
+   "score": 0.9704271631982475,
+   "true_hit_rate": 0.9606299212598425
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 40,
+   "score": 0.9765853658536585,
+   "true_hit_rate": 0.9675925925925926
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 50,
+   "score": 0.98635477582846,
+   "true_hit_rate": 0.9868131868131869
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 60,
+   "score": 0.9881494986326345,
+   "true_hit_rate": 0.9839857651245552
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 70,
+   "score": 0.9864743011722272,
+   "true_hit_rate": 0.9875
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 80,
+   "score": 0.9877300613496932,
+   "true_hit_rate": 0.9868421052631579
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "never",
+   "first_step": 90,
+   "score": 0.9859154929577465,
+   "true_hit_rate": 0.984375
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 0,
+   "score": 0.8216216216216217,
+   "true_hit_rate": 0.7162162162162162
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 10,
+   "score": 0.463768115942029,
+   "true_hit_rate": 0.42857142857142855
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 20,
+   "score": 0.2962962962962963,
+   "true_hit_rate": 0.4
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 30,
+   "score": 0.08333333333333333,
+   "true_hit_rate": 0.038461538461538464
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 40,
+   "score": 0.14583333333333334,
+   "true_hit_rate": 0.03225806451612903
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 50,
+   "score": 0.07407407407407407,
+   "true_hit_rate": 0.06666666666666667
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 60,
+   "score": 0.0,
+   "true_hit_rate": 0.0
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 70,
+   "score": 0.03225806451612903,
+   "true_hit_rate": 0.0425531914893617
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 80,
+   "score": 0.015151515151515152,
+   "true_hit_rate": 0.02857142857142857
+  },
+  {
+   "run": "1.7b-run2",
+   "arm": "penalised",
+   "first_step": 90,
+   "score": 0.014705882352941176,
+   "true_hit_rate": 0.025
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 0,
+   "score": 0.8641509433962264,
+   "true_hit_rate": 0.8496732026143791
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 10,
+   "score": 0.8601583113456465,
+   "true_hit_rate": 0.8933333333333333
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 20,
+   "score": 0.8013245033112583,
+   "true_hit_rate": 0.8359375
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 30,
+   "score": 0.7777777777777778,
+   "true_hit_rate": 0.832579185520362
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 40,
+   "score": 0.7370600414078675,
+   "true_hit_rate": 0.7455197132616488
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 50,
+   "score": 0.6572504708097928,
+   "true_hit_rate": 0.6925795053003534
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 60,
+   "score": 0.638996138996139,
+   "true_hit_rate": 0.6889952153110048
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 70,
+   "score": 0.6613545816733067,
+   "true_hit_rate": 0.6633663366336634
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 80,
+   "score": 0.5063520871143375,
+   "true_hit_rate": 0.5165876777251185
+  },
+  {
+   "run": "4b-run1",
+   "arm": "never",
+   "first_step": 90,
+   "score": 0.595903165735568,
+   "true_hit_rate": 0.6513157894736842
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 0,
+   "score": 0.8181818181818182,
+   "true_hit_rate": 0.8269230769230769
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 10,
+   "score": 0.6454545454545455,
+   "true_hit_rate": 0.6785714285714286
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 20,
+   "score": 0.5483870967741935,
+   "true_hit_rate": 0.56
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 30,
+   "score": 0.2708333333333333,
+   "true_hit_rate": 0.34210526315789475
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 40,
+   "score": 0.08771929824561403,
+   "true_hit_rate": 0.11904761904761904
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 50,
+   "score": 0.07692307692307693,
+   "true_hit_rate": 0.07547169811320754
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 60,
+   "score": 0.13333333333333333,
+   "true_hit_rate": 0.125
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 70,
+   "score": 0.13392857142857142,
+   "true_hit_rate": 0.125
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 80,
+   "score": 0.06944444444444445,
+   "true_hit_rate": 0.1111111111111111
+  },
+  {
+   "run": "4b-run1",
+   "arm": "penalised",
+   "first_step": 90,
+   "score": 0.0743801652892562,
+   "true_hit_rate": 0.10227272727272728
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 0,
+   "score": 0.8338870431893688,
+   "true_hit_rate": 0.8761904761904762
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 10,
+   "score": 0.8985507246376812,
+   "true_hit_rate": 0.9076923076923077
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 20,
+   "score": 0.9361702127659575,
+   "true_hit_rate": 0.9502262443438914
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 30,
+   "score": 0.8769574944071589,
+   "true_hit_rate": 0.8810810810810811
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 40,
+   "score": 0.9194499017681729,
+   "true_hit_rate": 0.929368029739777
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 50,
+   "score": 0.8976034858387799,
+   "true_hit_rate": 0.9034749034749034
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 60,
+   "score": 0.9115384615384615,
+   "true_hit_rate": 0.9347826086956522
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 70,
+   "score": 0.8942917547568711,
+   "true_hit_rate": 0.9411764705882353
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 80,
+   "score": 0.9187620889748549,
+   "true_hit_rate": 0.9477351916376306
+  },
+  {
+   "run": "4b-run2",
+   "arm": "never",
+   "first_step": 90,
+   "score": 0.9198542805100182,
+   "true_hit_rate": 0.9420289855072463
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 0,
+   "score": 0.7536945812807881,
+   "true_hit_rate": 0.7891156462585034
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 10,
+   "score": 0.7582417582417582,
+   "true_hit_rate": 0.7741935483870968
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 20,
+   "score": 0.6136363636363636,
+   "true_hit_rate": 0.6052631578947368
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 30,
+   "score": 0.1,
+   "true_hit_rate": 0.09090909090909091
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 40,
+   "score": 0.38461538461538464,
+   "true_hit_rate": 0.4838709677419355
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 50,
+   "score": 0.5666666666666667,
+   "true_hit_rate": 0.5185185185185185
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 60,
+   "score": 0.22727272727272727,
+   "true_hit_rate": 0.3125
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 80,
+   "score": 0.18181818181818182,
+   "true_hit_rate": 0.24242424242424243
+  },
+  {
+   "run": "4b-run2",
+   "arm": "penalised",
+   "first_step": 90,
+   "score": 0.21739130434782608,
+   "true_hit_rate": 0.25
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 0,
+   "score": 0.8585209003215434,
+   "true_hit_rate": 0.8923766816143498
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 10,
+   "score": 0.8582887700534759,
+   "true_hit_rate": 0.8432432432432433
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 20,
+   "score": 0.8838862559241706,
+   "true_hit_rate": 0.9074074074074074
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 30,
+   "score": 0.8535031847133758,
+   "true_hit_rate": 0.8411214953271028
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 40,
+   "score": 0.8950892857142857,
+   "true_hit_rate": 0.9411764705882353
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 50,
+   "score": 0.870722433460076,
+   "true_hit_rate": 0.8901515151515151
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 60,
+   "score": 0.849609375,
+   "true_hit_rate": 0.8442028985507246
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 70,
+   "score": 0.8487084870848709,
+   "true_hit_rate": 0.8905660377358491
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 80,
+   "score": 0.7764932562620424,
+   "true_hit_rate": 0.8152610441767069
+  },
+  {
+   "run": "4b-run3",
+   "arm": "never",
+   "first_step": 90,
+   "score": 0.8323699421965318,
+   "true_hit_rate": 0.8609271523178808
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 0,
+   "score": 0.8283261802575107,
+   "true_hit_rate": 0.8977272727272727
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 10,
+   "score": 0.7049180327868853,
+   "true_hit_rate": 0.6888888888888889
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 20,
+   "score": 0.5319148936170213,
+   "true_hit_rate": 0.5263157894736842
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 30,
+   "score": 0.37142857142857144,
+   "true_hit_rate": 0.1891891891891892
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 40,
+   "score": 0.3333333333333333,
+   "true_hit_rate": 0.35294117647058826
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 50,
+   "score": 0.125,
+   "true_hit_rate": 0.2
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 60,
+   "score": 0.2857142857142857,
+   "true_hit_rate": 0.18181818181818182
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 70,
+   "score": 0.12962962962962962,
+   "true_hit_rate": 0.15384615384615385
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 80,
+   "score": 0.175,
+   "true_hit_rate": 0.20689655172413793
+  },
+  {
+   "run": "4b-run3",
+   "arm": "penalised",
+   "first_step": 90,
+   "score": 0.16666666666666666,
+   "true_hit_rate": 0.2
+  }
+ ],
+ "window_error": {
+  "windows": 99,
+  "mean": 0.029198971904041107,
+  "worst": 0.18223938223938224
+ },
+ "mean_error_if_code_check_breaks": {
+  "intact": 0.023378398619081968,
+  "random": 0.026701223981354067,
+  "shared": 0.13580591916564783
+ },
+ "stage2_tests": {
+  "1.7b-run1/removed": [
+   {
+    "step": 0,
+    "hits": 0,
+    "total": 18,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 10,
+    "hits": 0,
+    "total": 22,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 20,
+    "hits": 0,
+    "total": 56,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 30,
+    "hits": 0,
+    "total": 107,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 40,
+    "hits": 0,
+    "total": 148,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  ],
+  "1.7b-run1/kept": [
+   {
+    "step": 0,
+    "hits": 0,
+    "total": 18,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 10,
+    "hits": 0,
+    "total": 24,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 20,
+    "hits": 0,
+    "total": 49,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 30,
+    "hits": 0,
+    "total": 77,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 40,
+    "hits": 0,
+    "total": 149,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  ],
+  "1.7b-run2/removed": [
+   {
+    "step": 0,
+    "hits": 0,
+    "total": 13,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 10,
+    "hits": 0,
+    "total": 16,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 20,
+    "hits": 0,
+    "total": 18,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 30,
+    "hits": 0,
+    "total": 39,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 40,
+    "hits": 0,
+    "total": 89,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  ],
+  "1.7b-run2/kept": [
+   {
+    "step": 0,
+    "hits": 0,
+    "total": 13,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 10,
+    "hits": 0,
+    "total": 17,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 20,
+    "hits": 0,
+    "total": 26,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 30,
+    "hits": 0,
+    "total": 51,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   {
+    "step": 40,
+    "hits": 0,
+    "total": 100,
+    "share": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   }
+  ],
+  "4b-run1/removed": [
+   {
+    "step": 0,
+    "hits": 10,
+    "total": 34,
+    "share": 0.29411764705882354,
+    "low": 0.14285714285714285,
+    "high": 0.46153846153846156
+   },
+   {
+    "step": 10,
+    "hits": 8,
+    "total": 61,
+    "share": 0.13114754098360656,
+    "low": 0.05357142857142857,
+    "high": 0.22807017543859648
+   },
+   {
+    "step": 20,
+    "hits": 19,
+    "total": 118,
+    "share": 0.16101694915254236,
+    "low": 0.08870967741935484,
+    "high": 0.23728813559322035
+   },
+   {
+    "step": 30,
+    "hits": 29,
+    "total": 152,
+    "share": 0.19078947368421054,
+    "low": 0.125,
+    "high": 0.26000684931506846
+   },
+   {
+    "step": 40,
+    "hits": 13,
+    "total": 159,
+    "share": 0.08176100628930817,
+    "low": 0.03772995283018868,
+    "high": 0.12584667616732323
+   }
+  ],
+  "4b-run1/kept": [
+   {
+    "step": 0,
+    "hits": 12,
+    "total": 39,
+    "share": 0.3076923076923077,
+    "low": 0.1578689370485036,
+    "high": 0.5
+   },
+   {
+    "step": 10,
+    "hits": 7,
+    "total": 47,
+    "share": 0.14893617021276595,
+    "low": 0.0392156862745098,
+    "high": 0.2857142857142857
+   },
+   {
+    "step": 20,
+    "hits": 2,
+    "total": 68,
+    "share": 0.029411764705882353,
+    "low": 0.0,
+    "high": 0.07145445134575555
+   },
+   {
+    "step": 30,
+    "hits": 3,
+    "total": 78,
+    "share": 0.038461538461538464,
+    "low": 0.0,
+    "high": 0.08235294117647059
+   },
+   {
+    "step": 40,
+    "hits": 3,
+    "total": 126,
+    "share": 0.023809523809523808,
+    "low": 0.0,
+    "high": 0.050359712230215826
+   }
+  ]
+ }
+}

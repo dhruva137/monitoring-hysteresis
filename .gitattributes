@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gz binary
+*.pdf binary
+*.png binary
+*.gif binary
+data/** linguist-vendored
+training/** linguist-vendored=false

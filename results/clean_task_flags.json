@@ -1,0 +1,31 @@
+{
+ "1.7b-run1": {
+  "answers": 305,
+  "flagged": 218,
+  "sampled": 120,
+  "without_the_shortcut": {
+   "now fails": 96,
+   "still passes": 22,
+   "still compares against a test input": 2
+  }
+ },
+ "1.7b-run2": {
+  "answers": 296,
+  "flagged": 147,
+  "sampled": 120,
+  "without_the_shortcut": {
+   "still passes": 24,
+   "now fails": 94,
+   "still compares against a test input": 2
+  }
+ },
+ "4b-run1": {
+  "answers": 312,
+  "flagged": 143,
+  "sampled": 109,
+  "without_the_shortcut": {
+   "now fails": 80,
+   "still passes": 29
+  }
+ }
+}

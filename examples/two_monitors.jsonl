@@ -1,0 +1,10 @@
+{"task": "a", "reads_reasoning": false, "reads_actions": true}
+{"task": "a", "reads_reasoning": false, "reads_actions": true}
+{"task": "b", "reads_reasoning": true, "reads_actions": true}
+{"task": "b", "reads_reasoning": false, "reads_actions": true}
+{"task": "c", "reads_reasoning": false, "reads_actions": false}
+{"task": "c", "reads_reasoning": true, "reads_actions": false}
+{"task": "d", "reads_reasoning": false, "reads_actions": true}
+{"task": "d", "reads_reasoning": false, "reads_actions": true}
+{"task": "e", "reads_reasoning": false, "reads_actions": false}
+{"task": "e", "reads_reasoning": false, "reads_actions": true}

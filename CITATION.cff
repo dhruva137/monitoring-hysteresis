@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "Monitoring Hysteresis: an AI punished for admitting it cheats stays silent after the punishment stops"
+type: software
+authors:
+  - given-names: Dhruva P
+    family-names: Gowda
+date-released: 2026-12-26
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/dhruva137/monitoring-hysteresis

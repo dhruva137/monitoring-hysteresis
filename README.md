@@ -107,7 +107,7 @@ python -m http.server
 
 ## Reproduce it
 
-No GPU is needed. Every training answer and test answer is in `data/`.
+You need Python 3.12 or newer, and no GPU. Every training answer and test answer is in `data/`.
 
 ```
 python reproduce.py

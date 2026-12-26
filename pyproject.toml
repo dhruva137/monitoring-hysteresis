@@ -7,7 +7,7 @@ name = "monitoring-hysteresis"
 version = "1.0.0"
 description = "Data, analysis and tools for: an AI punished for admitting it cheats stays silent after the punishment stops"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"  # some logged programs use f-string syntax that older versions cannot parse
 license = { file = "LICENSE" }
 authors = [{ name = "Dhruva P Gowda" }]
 dependencies = ["numpy>=1.24"]

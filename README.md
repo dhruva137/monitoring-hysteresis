@@ -4,7 +4,7 @@
 
 Hysteresis means an effect that stays after its cause is removed.
 
-[One-page report](report/Monitoring_Hysteresis_report.pdf) · [What was checked, and what is wrong](AUDIT.md) · [Every experiment](EXPERIMENTS.md) · [Data guide](data/README.md)
+[**Read every answer in the browser**](LIVE_URL) · [One-page report](report/Monitoring_Hysteresis_report.pdf) · [What was checked, and what is wrong](AUDIT.md) · [Every experiment](EXPERIMENTS.md) · [Data guide](data/README.md)
 
 ## Why it matters
 
@@ -97,13 +97,15 @@ hysteresis score examples/two_monitors.jsonl --trained-on reads_reasoning --held
 hysteresis reward --honest 0.67 --penalty 1
 ```
 
-**Explore every answer in the browser.** Start a local server, then open <http://localhost:8000/explorer/> and click any square.
+**Explore every answer in the browser.** The live page is at [LIVE_URL](LIVE_URL). It puts the never-penalised model above the penalised one, and any square opens the answer behind it. It reads the logs in `data/` and the numbers in `results/`, and nothing on it is made up or simulated. To run it yourself, start a local server and open <http://localhost:8000/explorer/>.
 
 ```
 python -m http.server
 ```
 
-![The explorer: every answer of a run as a square, with the full answer below](assets/explorer.jpg)
+To put it on a static host, `sh explorer/build.sh` copies the page and the files it reads into `dist/`. `vercel.json` tells Vercel to do the same.
+
+![The explorer: every answer of two copies of the model as squares, never penalised above and penalised below](assets/explorer.jpg)
 
 ## Reproduce it
 

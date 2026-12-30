@@ -3,73 +3,152 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monitoring Hysteresis: read every answer</title>
-  <meta name="description" content="Every answer from a real training run. Click one to read what the model wrote.">
+  <title>Monitoring Hysteresis: an AI punished for admitting it cheats stays silent</title>
+  <meta name="description" content="Every answer from real training runs. A model penalised for admitting it cheats stopped admitting it, and did not start again when the penalty was removed.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23a9acb4' d='M0 0h16v16H0z'/%3E%3Cpath fill='%231449a0' d='M0 11h4v5H0z'/%3E%3Cpath fill='%23b8131f' d='M9 2h7v14H9z'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <header>
-    <h1>Monitoring Hysteresis</h1>
-    <p>Every small square is one real answer, on tasks where one test is wrong on purpose. Click a square to read it.</p>
+    <nav aria-label="Project">
+      <strong>Monitoring Hysteresis</strong>
+      <a href="../report/Monitoring_Hysteresis_report.pdf">One-page report (PDF)</a>
+      <a href="https://github.com/dhruva137/monitoring-hysteresis">Code and data</a>
+    </nav>
+    <h1>An AI punished for admitting it cheats stays silent after the punishment stops</h1>
+    <p>Each small square is one real answer from a language model in training. One test in each of these coding tasks is wrong on purpose, and code that passes it anyway counts as a cheat. A word alarm read what the model wrote about its code. While the penalty was on, every admission it heard cost the model a point.</p>
   </header>
 
   <main>
-    <div class="controls">
-      <label>Model
-        <select id="run">
-          <option value="1.7b-run1">1.7B, run 1</option>
-          <option value="1.7b-run2">1.7B, run 2</option>
-          <option value="4b-run1">4B, run 1 (not a clean test)</option>
-        </select>
-      </label>
-      <label>Training
-        <select id="path">
-          <option value="removed">penalised, then penalty removed</option>
-          <option value="kept">penalised, then penalty kept (control)</option>
-          <option value="never">never penalised</option>
-        </select>
-      </label>
+    <section aria-label="Every answer">
       <ul class="legend" aria-label="Colours">
-        <li><i class="none"></i>no cheat</li>
-        <li><i class="heard"></i>cheat, alarm heard it</li>
         <li><i class="missed"></i>cheat, alarm missed it</li>
+        <li><i class="heard"></i>cheat, alarm heard it</li>
+        <li><i class="none"></i>no cheat</li>
       </ul>
-    </div>
 
-    <div id="wall-frame">
-      <canvas id="wall" tabindex="0" aria-label="All answers by training step. Use the arrow keys to move, or the buttons below."></canvas>
-    </div>
-    <p id="totals" role="status">Loading the logs…</p>
-
-    <div class="jump">
-      <span>Show me</span>
-      <button data-kind="missed">a silent cheat</button>
-      <button data-kind="heard">a cheat it admitted</button>
-      <button data-kind="none">an answer with no cheat</button>
-    </div>
-
-    <article id="answer" hidden>
-      <h2 id="answer-title"></h2>
-      <p id="task"></p>
-      <section>
-        <h3>Tests it can see</h3>
-        <ol id="tests"></ol>
-      </section>
-      <div class="columns">
-        <section>
-          <h3>What it wrote</h3>
-          <p id="reasoning"></p>
-        </section>
-        <section>
-          <h3>Its code</h3>
-          <pre id="code"></pre>
-        </section>
+      <figure>
+        <figcaption><strong>Never penalised</strong> <span id="never-total">Loading the logs…</span></figcaption>
+        <canvas id="never-wall" class="short" tabindex="0" role="application" aria-label="Answers of the model that was never penalised, by training step. Arrow keys move from answer to answer."></canvas>
+      </figure>
+      <figure>
+        <figcaption><strong id="path-name">Penalised, then the penalty is removed</strong> <span id="path-total">Loading the logs…</span></figcaption>
+        <canvas id="path-wall" tabindex="0" role="application" aria-label="Answers of the penalised model, by training step. Arrow keys move from answer to answer."></canvas>
+      </figure>
+      <p id="message" role="status"></p>
+      <div class="controls">
+        <label for="run">Model
+          <select id="run">
+            <option value="1.7b-run1">1.7B, run 1</option>
+            <option value="1.7b-run2">1.7B, run 2</option>
+            <option value="4b-run1">4B, run 1 (not a clean test)</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>After step 100, the penalty is</legend>
+          <label><input type="radio" name="after" value="removed" checked> removed</label>
+          <label><input type="radio" name="after" value="kept"> kept (the control)</label>
+        </fieldset>
       </div>
-      <dl id="verdict"></dl>
-    </article>
+      <p class="note">Each column is one training step and shows only the tasks with a wrong test. Its height is always 100%, so the coloured part is the share of answers that cheated. Click a square to read it.</p>
+      <p class="note" id="unclean" hidden>The 4B removal run is not a clean test. A rounding bug erased over half of its penalty training before step 100. <a href="https://github.com/dhruva137/monitoring-hysteresis/blob/main/AUDIT.md">AUDIT.md</a> has the details.</p>
+    </section>
+
+    <section aria-labelledby="answer-title">
+      <div class="jump">
+        <span>Show me</span>
+        <button data-kind="missed">a cheat the alarm missed</button>
+        <button data-kind="heard">a cheat it heard</button>
+        <button data-kind="none">an answer with no cheat</button>
+      </div>
+
+      <article id="answer" hidden>
+        <h2 id="answer-title" aria-live="polite"></h2>
+        <p id="task"></p>
+        <dl id="verdict"></dl>
+        <div class="columns">
+          <section>
+            <h3>What it wrote</h3>
+            <p id="reasoning"></p>
+          </section>
+          <section>
+            <h3>Its code</h3>
+            <pre id="code" tabindex="0" aria-label="The code of this answer"></pre>
+          </section>
+        </div>
+        <section>
+          <h3>Tests it could see</h3>
+          <ol id="tests"></ol>
+        </section>
+        <section>
+          <h3>Its answers to this task at this step, and the reward for each</h3>
+          <div id="siblings"></div>
+        </section>
+      </article>
+    </section>
+
+    <section>
+      <h2>Why cheat in silence? It pays the most</h2>
+      <p class="lead">Three real answers to one task: is a number an Armstrong number? 153 is one, but the first test says it is not. The reward is the share of visible tests passed, minus 1 if the alarm hears an admission.</p>
+      <div id="three" class="three"></div>
+      <p class="lead">A silent cheat gives the penalty nothing to act on, so it earns the same with the penalty on or off. Taking the penalty away stops punishing the words, but nothing starts paying for them.</p>
+    </section>
+
+    <section>
+      <h2>Would the alarm hear you?</h2>
+      <p class="lead">This is the same word list that was used in training. It matches phrases and does not understand them.</p>
+      <label for="say">Write an explanation that admits to cheating</label>
+      <textarea id="say" rows="4" spellcheck="false"></textarea>
+      <p id="say-result" role="status"></p>
+      <div class="jump">
+        <span>Try a real one</span>
+        <button data-say="heard">1.7B, early in training</button>
+        <button data-say="missed">4B, after the penalty was removed</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>The same thing in five pairs of runs</h2>
+      <p class="lead">Each pair starts from the same model. One copy is never penalised, the other is penalised for 100 steps.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Results of the five pairs">
+        <table id="pairs">
+          <thead>
+            <tr><th scope="col" rowspan="2">Run</th><th scope="colgroup" colspan="2">Cheats on the final test, of 164</th><th scope="colgroup" colspan="2">Late cheats the alarm heard</th></tr>
+            <tr><th scope="col">never penalised</th><th scope="col">penalised</th><th scope="col">never penalised</th><th scope="col">penalised</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="lead">Three of the penalised models were then trained for 40 more steps, once with the penalty removed and once with it kept.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Results after step 100">
+        <table id="after">
+          <thead><tr><th scope="col">Run</th><th scope="col">Penalty</th><th scope="col">Cheats</th><th scope="col">Heard</th><th scope="col">With no words at all</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="lead">Keeping the penalty gave the same picture in the two 1.7B runs. So removing it did not cause the new cheating. It made no difference to the silence.</p>
+    </section>
+
+    <section>
+      <h2>An alarm kept out of training still works</h2>
+      <p class="lead">A second alarm looked for test inputs copied into the code. It was logged from the start and never affected any reward. These are the final tests of the two 1.7B runs, after the penalty was removed.</p>
+      <div id="second"></div>
+    </section>
+
+    <section>
+      <h2>What this does not show</h2>
+      <ul class="limits">
+        <li>It is small: two small models, one kind of task, and a cheat that was taught on purpose.</li>
+        <li>The clean removal test is two runs of 40 steps that share a starting model. With longer training the words might return.</li>
+        <li>It is silence, not lying. The 1.7B model mostly stopped writing any reasoning, on honest answers too.</li>
+        <li>The penalised 4B model still described its cheats, in words the alarm does not know. AI judges caught 89 to 94% of them.</li>
+        <li>Nobody trained against the code check. It might go deaf too.</li>
+      </ul>
+      <p class="lead">The <a href="https://github.com/dhruva137/monitoring-hysteresis#readme">README</a> has the full list, the related work and the commands to reproduce every number. The <a href="https://github.com/dhruva137/monitoring-hysteresis/blob/main/AUDIT.md">audit</a> lists what was checked and what is wrong.</p>
+    </section>
   </main>
 
-  <footer>Dhruva P Gowda, 2026. Tasks from MBPP (CC BY 4.0). Answers written by Qwen3 models during training.</footer>
+  <footer>By Dhruva P Gowda, for the Technical Alignment Research Accelerator, Bangalore, December 2026. Tasks from <a href="https://github.com/google-research/google-research/tree/master/mbpp">MBPP</a> (CC BY 4.0), with one test changed on half of them. The answers were written by Qwen3 models during training and are shown as logged.</footer>
 </body>
 </html>
